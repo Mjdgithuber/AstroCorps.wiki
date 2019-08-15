@@ -3,4 +3,5 @@ The AstroCorps engine also provides a scripting engine to allow users to run mod
 
 AstroCorps uses Lua as it's scripting language as it is fast, simple to write, and has one of the best wrapper libraries ever _Sol3_
 
-## Directory
+## Pages
+* [Usertypes](https://github.com/Mjdgithuber/AstroCorps/wiki/Usertypes)
