@@ -62,3 +62,8 @@ local OurEntityConstructor = {
 -- finally load our entity into the global constructor table
 EntityCreator.OurEntityName = OurEntityConstructor
 ```
+
+Now that we have made our new entity we should see how we can actually use it.
+```lua
+
+```
