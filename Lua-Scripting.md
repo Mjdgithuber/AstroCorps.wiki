@@ -5,3 +5,4 @@ AstroCorps uses Lua as it's scripting language as it is fast, simple to write, a
 
 ## Pages
 * [Usertypes](https://github.com/Mjdgithuber/AstroCorps/wiki/Usertypes)
+* [Entity System](https://github.com/Mjdgithuber/AstroCorps/wiki/Entity-System)
